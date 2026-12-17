@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000021-A70C-FlooredRealPowersGiveAlmostEverywhereMeanConvergence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6d34a3807b7d3949f777a0a8a3e356fce949ddbdeb4029b54cf457b15cd6bfcc",
+      "source": {
+        "revision": "217e72b9064bce9542308a02b2dba03fc7574d21",
+        "path": "README.md",
+        "sha256": "a79194419323320b9462796b25fab2a53d644ef3772dbbe77ba3879e9694beb9",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Er64b, Section II, printed p. 58, paragraph beginning “My lacunary sequence”, final question and parenthesis. Equation (12) and the integer-base result are on printed p. 57.",
+        "prior_credit": "Erdős posed the question for real bases and credited Raikov for the integer-base case for every integrable function."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real base $a>1$ and every real-valued $f$ in $L^2([0,1])$ or $L^1([0,1])$, is it true that\n\n$$\n\\lim_{N\\to\\infty}\\frac{1}{N}\\sum_{k=1}^{N} f(\\{\\alpha\\lfloor a^k\\rfloor\\})\n=\\int_0^1 f(t)\\,dt\n$$\n\nfor Lebesgue-almost every $\\alpha\\in[0,1]$?",
+          "title": "Erdős’s question on almost-everywhere mean convergence along floored powers",
+          "value": "This target asks how far Raikov’s mean-convergence theorem extends when every power of a real base is rounded down to an integer."
+        },
+        "zh": {
+          "statement": "对任意实数底数 $a>1$ 和任意属于 $L^2([0,1])$ 或 $L^1([0,1])$ 的实值函数 $f$，下式是否对 Lebesgue 几乎处处的 $\\alpha\\in[0,1]$ 成立？\n\n$$\n\\lim_{N\\to\\infty}\\frac{1}{N}\\sum_{k=1}^{N} f(\\{\\alpha\\lfloor a^k\\rfloor\\})\n=\\int_0^1 f(t)\\,dt\n$$",
+          "title": "Erdős 关于实数幂取整序列采样均值几乎处处收敛的问题",
+          "value": "明确 Raikov 的均值收敛结论能否扩展到实数底数的各次幂向下取整所得的序列。"
+        }
+      }
+    }
+  }
 }
